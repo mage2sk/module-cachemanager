@@ -6,6 +6,8 @@ The module works at the cache and HTTP layer and ships no frontend templates or 
 
 Product page: [Magento 2 Cache Manager](https://kishansavaliya.com/magento-2-cachemanager.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Cleans the cache tags of the saved product, category, CMS page or CMS block when that entity is saved, with separate on/off switches for products, categories and CMS content.
@@ -151,7 +153,7 @@ The table `panth_cache_warmup_log` and the configuration values stored under `pa
 ## Support
 
 - Product page: [Magento 2 Cache Manager](https://kishansavaliya.com/magento-2-cachemanager.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-cachemanager/issues)
 
