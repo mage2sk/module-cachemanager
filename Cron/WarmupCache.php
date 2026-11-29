@@ -357,7 +357,6 @@ class WarmupCache
                 }
 
                 curl_multi_remove_handle($multiHandle, $ch);
-                curl_close($ch);
             }
 
             curl_multi_close($multiHandle);
