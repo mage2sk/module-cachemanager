@@ -153,7 +153,7 @@ The table `panth_cache_warmup_log` and the configuration values stored under `pa
 ## Support
 
 - Product page: [Magento 2 Cache Manager](https://kishansavaliya.com/magento-2-cachemanager.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-cachemanager/issues)
 
